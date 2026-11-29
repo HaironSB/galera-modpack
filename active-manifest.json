@@ -3,7 +3,7 @@
   "pack": {
     "id": "minecraft-galera-survival",
     "name": "Minecraft Galera Survival",
-    "version": "1.1.0"
+    "version": "1.0.0"
   },
   "minecraft": {
     "version": "1.21.1"
@@ -51,53 +51,18 @@
       "sha256": "34ccdacf13bb9351fe43ce61912c2e09b72364e43e787d36ba3d2d04dec75a52",
       "downloadUrl": "https://cdn.modrinth.com/data/Ha28R6CL/versions/bdhiINYC/fabric-language-kotlin-1.13.13%2Bkotlin.2.4.10.jar",
       "destinationPath": null
-    },
-    {
-      "side": "client",
-      "id": "modmenu",
-      "version": "11.0.5",
-      "required": true,
-      "source": "modrinth",
-      "projectId": "mOgUt4GM",
-      "fileName": "modmenu-11.0.5.jar",
-      "sha256": "afa55fe4e7c48560126dbe654fa9647f141bc6ffd3ce35525b65dd65d88251b5",
-      "downloadUrl": "https://cdn.modrinth.com/data/mOgUt4GM/versions/6lgOkclV/modmenu-11.0.5.jar",
-      "destinationPath": null
-    },
-    {
-      "side": "both",
-      "id": "fabric-api",
-      "version": "0.116.18\u002B1.21.1",
-      "required": true,
-      "source": "modrinth",
-      "projectId": "P7dR8mSH",
-      "fileName": "fabric-api-0.116.18\u002B1.21.1.jar",
-      "sha256": "1cb46442dda6d3be9979a2619610eb1c1f6641cd7ed7cb3eec058589ce9eed46",
-      "downloadUrl": "https://cdn.modrinth.com/data/P7dR8mSH/versions/5SwzqWUu/fabric-api-0.116.18%2B1.21.1.jar",
-      "destinationPath": null
-    },
-    {
-      "side": "both",
-      "id": "placeholder-api",
-      "version": "2.4.2\u002B1.21",
-      "required": true,
-      "source": "modrinth",
-      "projectId": "eXts2L7r",
-      "fileName": "placeholder-api-2.4.2\u002B1.21.jar",
-      "sha256": "c0187ee299527ac7a3e0b1e83601dcdc0de631e286fe41e6be1a75958ea8e443",
-      "downloadUrl": "https://cdn.modrinth.com/data/eXts2L7r/versions/U5bhVym2/placeholder-api-2.4.2%2B1.21.jar",
-      "destinationPath": null
     }
   ],
-  "configs": [],
-  "resourcePacks": [],
-  "shaderPacks": [],
+  "configs": null,
+  "resourcePacks": null,
+  "shaderPacks": null,
   "server": {
     "name": "Galera Survival",
     "host": "galera.local",
     "port": 25565
   },
   "releaseNotes": [
-    "Teste: Mod menu e Fabric API adicionados"
+    "Initial release of Minecraft Galera Survival modpack",
+    "Includes Fabric Loader 0.16.5, Sodium, Iris, and Fabric Language Kotlin"
   ]
 }
