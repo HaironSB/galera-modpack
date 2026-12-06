@@ -3,7 +3,7 @@
   "pack": {
     "id": "minecraft-galera-survival",
     "name": "Minecraft Galera Survival",
-    "version": "1.3.0"
+    "version": "1.4.0"
   },
   "minecraft": {
     "version": "1.21.1"
@@ -110,6 +110,76 @@
     "port": 25565
   },
   "releaseNotes": [
-    "corrrigido erro do fabric e atualizado para vers\u00E3o mais recente"
+    "Presets de visual: escolha Leve, M\u00E9dio ou Alto na aba Visual (shader \u002B texturas prontos)",
+    "O launcher recomenda o preset certo pro seu PC"
+  ],
+  "featuredVisuals": null,
+  "visualPresets": [
+    {
+      "id": "leve",
+      "name": "Leve",
+      "description": "Visual limpo e leve, sem shader ligado. Roda liso em qualquer PC.",
+      "shaders": [
+        {
+          "projectId": "UaS8ROxa",
+          "profile": "LOW",
+          "active": false
+        }
+      ],
+      "resourcePacks": [
+        "rox3U8B6"
+      ],
+      "optionalMods": []
+    },
+    {
+      "id": "medio",
+      "name": "M\u00E9dio",
+      "description": "Shader Complementary no perfil m\u00E9dio, folhas mais cheias e texturas n\u00EDtidas.",
+      "shaders": [
+        {
+          "projectId": "HVnmMxH1",
+          "profile": "MEDIUM",
+          "active": true
+        },
+        {
+          "projectId": "Q1vvjJYV",
+          "profile": "MEDIUM",
+          "active": false
+        }
+      ],
+      "resourcePacks": [
+        "uvpymuxq",
+        "w0TnApzs"
+      ],
+      "optionalMods": []
+    },
+    {
+      "id": "alto",
+      "name": "Alto",
+      "description": "Shader Complementary no perfil alto, folhas e planta\u00E7\u00F5es em 3D e texturas em alta resolu\u00E7\u00E3o.",
+      "shaders": [
+        {
+          "projectId": "HVnmMxH1",
+          "profile": "HIGH",
+          "active": true
+        },
+        {
+          "projectId": "R6NEzAwj",
+          "profile": "HIGH",
+          "active": false
+        },
+        {
+          "projectId": "Y8161YLz",
+          "profile": "High",
+          "active": false
+        }
+      ],
+      "resourcePacks": [
+        "uvpymuxq",
+        "UGEVQ6t9",
+        "r4GILswZ"
+      ],
+      "optionalMods": []
+    }
   ]
 }
