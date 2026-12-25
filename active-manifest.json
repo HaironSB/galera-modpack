@@ -3,7 +3,7 @@
   "pack": {
     "id": "minecraft-galera-survival",
     "name": "Minecraft Galera Survival",
-    "version": "1.5.0"
+    "version": "1.6.0"
   },
   "minecraft": {
     "version": "26.3"
@@ -247,13 +247,13 @@
     {
       "side": "both",
       "id": "modernfix-mvus",
-      "version": "5.27.21-build.2",
+      "version": "5.29.1-build.2\u002Bmc26.3",
       "required": true,
       "source": "modrinth",
       "projectId": "TjSm1wrD",
-      "fileName": "modernfix-5.27.21-build.2.jar",
-      "sha256": "9b87dbcbed2a0daae939b82613648c2fc498b7fb73ac88534057bcb29cee2486",
-      "downloadUrl": "https://cdn.modrinth.com/data/TjSm1wrD/versions/SNAb2xVu/modernfix-5.27.21-build.2.jar",
+      "fileName": "modernfix-fabric-5.29.1-build.2\u002Bmc26.3.jar",
+      "sha256": "f2a869e96bf1a84e2ccfc20ddb1f60a37bda569ff17970eafc0a86608b16116b",
+      "downloadUrl": "https://cdn.modrinth.com/data/TjSm1wrD/versions/ePSrE1Ng/modernfix-fabric-5.29.1-build.2%2Bmc26.3.jar",
       "destinationPath": null
     },
     {
@@ -350,18 +350,6 @@
       "fileName": "shulkerboxtooltip-fabric-5.4.3\u002B26.3.jar",
       "sha256": "2d4a8abd7f7b66daa5073bf5ea2871b3f2d94864d2497d945f71cc961980aaa6",
       "downloadUrl": "https://cdn.modrinth.com/data/2M01OLQq/versions/60krd8u8/shulkerboxtooltip-fabric-5.4.3%2B26.3.jar",
-      "destinationPath": null
-    },
-    {
-      "side": "client",
-      "id": "zoomify",
-      "version": "2.17.2\u002Bmc26.3",
-      "required": true,
-      "source": "modrinth",
-      "projectId": "w7ThoJFB",
-      "fileName": "zoomify-2.17.2\u002Bmc26.3-universal.jar",
-      "sha256": "7e1fa1490c4d14cf7ad28ddbb903b20a0626dade11a16302b9e897b76f080436",
-      "downloadUrl": "https://cdn.modrinth.com/data/w7ThoJFB/versions/TmQ26dl5/zoomify-2.17.2%2Bmc26.3-universal.jar",
       "destinationPath": null
     },
     {
@@ -602,18 +590,6 @@
       "fileName": "PresenceFootsteps-1.15.0\u002B26.3.jar",
       "sha256": "723f3db9996a258a8cf4c283026eac0f0a78895c2f0b90f2d9e789eb7e4d0be4",
       "downloadUrl": "https://cdn.modrinth.com/data/rcTfTZr3/versions/dadB31Pe/PresenceFootsteps-1.15.0%2B26.3.jar",
-      "destinationPath": null
-    },
-    {
-      "side": "client",
-      "id": "rsls",
-      "version": "1.4.1",
-      "required": false,
-      "source": "modrinth",
-      "projectId": "SKW62Pht",
-      "fileName": "rsls-1.4.1.jar",
-      "sha256": "1bfcc44cb14189e74f193b34cfc8fbcb2b4962f2e7a17b1237f5bbcd599582fc",
-      "downloadUrl": "https://cdn.modrinth.com/data/SKW62Pht/versions/J12JO5WB/rsls-1.4.1.jar",
       "destinationPath": null
     },
     {
@@ -914,8 +890,7 @@
     "port": 25565
   },
   "releaseNotes": [
-    "Minecraft 26.3, com uma lista nova de mods",
-    "Presets Leve, M\u00E9dio e Alto refeitos: shaders, texturas, mods e desempenho prontos"
+    "Pequenas atualiza\u00E7oes de estabilidade"
   ],
   "featuredVisuals": null,
   "visualPresets": [
@@ -1026,7 +1001,6 @@
         "coolrain",
         "sound",
         "presence-footsteps",
-        "rsls",
         "immersivemusicmod",
         "continuity",
         "entity-model-features",
@@ -1133,7 +1107,6 @@
         "coolrain",
         "sound",
         "presence-footsteps",
-        "rsls",
         "immersivemusicmod",
         "continuity",
         "entity-model-features",
