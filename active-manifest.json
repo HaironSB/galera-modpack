@@ -3,7 +3,7 @@
   "pack": {
     "id": "minecraft-galera-survival",
     "name": "Minecraft Galera Survival",
-    "version": "1.6.0"
+    "version": "1.7.0"
   },
   "minecraft": {
     "version": "26.3"
@@ -642,18 +642,6 @@
     },
     {
       "side": "client",
-      "id": "hold-my-items",
-      "version": "6.0.1",
-      "required": false,
-      "source": "modrinth",
-      "projectId": "AP8rDDLS",
-      "fileName": "holdmyitems-6.0.1-fabric-26.3.jar",
-      "sha256": "00bc9b3a00b82548abeaab08176f7a467a3c203f4fe555fdffa2f86361217aef",
-      "downloadUrl": "https://cdn.modrinth.com/data/AP8rDDLS/versions/oPZbBEqa/holdmyitems-6.0.1-fabric-26.3.jar",
-      "destinationPath": null
-    },
-    {
-      "side": "client",
       "id": "not-enough-animations",
       "version": "1.12.8",
       "required": false,
@@ -890,7 +878,7 @@
     "port": 25565
   },
   "releaseNotes": [
-    "Pequenas atualiza\u00E7oes de estabilidade"
+    "Hold my itens removido"
   ],
   "featuredVisuals": null,
   "visualPresets": [
@@ -1005,7 +993,6 @@
         "continuity",
         "entity-model-features",
         "entitytexturefeatures",
-        "hold-my-items",
         "not-enough-animations",
         "3dskinlayers",
         "wavey-capes",
@@ -1034,10 +1021,6 @@
         {
           "id": "continuity:default",
           "modId": "continuity"
-        },
-        {
-          "id": "holdmyitems:pack_test",
-          "modId": "hold-my-items"
         }
       ],
       "performance": {
@@ -1111,7 +1094,6 @@
         "continuity",
         "entity-model-features",
         "entitytexturefeatures",
-        "hold-my-items",
         "not-enough-animations",
         "3dskinlayers",
         "wavey-capes",
@@ -1140,10 +1122,6 @@
         {
           "id": "continuity:default",
           "modId": "continuity"
-        },
-        {
-          "id": "holdmyitems:pack_test",
-          "modId": "hold-my-items"
         }
       ],
       "performance": {

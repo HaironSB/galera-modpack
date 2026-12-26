@@ -1,0 +1,1144 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "minecraft-galera-survival",
+    "name": "Minecraft Galera Survival",
+    "version": "1.7.0"
+  },
+  "minecraft": {
+    "version": "26.3"
+  },
+  "loader": {
+    "type": "fabric",
+    "version": "0.20.1"
+  },
+  "java": {
+    "majorVersion": 25
+  },
+  "mods": [
+    {
+      "side": "both",
+      "id": "fabric-api",
+      "version": "0.170.0\u002B26.3",
+      "required": true,
+      "source": "modrinth",
+      "projectId": "P7dR8mSH",
+      "fileName": "fabric-api-0.170.0\u002B26.3.jar",
+      "sha256": "b09d2387498d66f1abaf68a88ad7d26e9f59d2a3eb75e6f7c4cd25b4972ce63b",
+      "downloadUrl": "https://cdn.modrinth.com/data/P7dR8mSH/versions/uim1dISX/fabric-api-0.170.0%2B26.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "both",
+      "id": "cloth-config",
+      "version": "26.3.172\u002Bfabric",
+      "required": true,
+      "source": "modrinth",
+      "projectId": "9s6osm5g",
+      "fileName": "cloth-config-fabric-26.3.172.jar",
+      "sha256": "2e992b7e2311c4c652b64798924f24e021b4207314bc80e3e7a6ee99a0143529",
+      "downloadUrl": "https://cdn.modrinth.com/data/9s6osm5g/versions/vlfDgGDj/cloth-config-fabric-26.3.172.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "both",
+      "id": "yacl",
+      "version": "3.9.12\u002B26.3-fabric",
+      "required": true,
+      "source": "modrinth",
+      "projectId": "1eAoo2KR",
+      "fileName": "yet_another_config_lib_v3-3.9.12\u002B26.3-fabric.jar",
+      "sha256": "58f92e6ba2aa8953ef173678f77fb75905f45c60896a9c71b22463baacdd7454",
+      "downloadUrl": "https://cdn.modrinth.com/data/1eAoo2KR/versions/GAdyZJj9/yet_another_config_lib_v3-3.9.12%2B26.3-fabric.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "both",
+      "id": "fabric-language-kotlin",
+      "version": "1.14.4\u002Bkotlin.2.5.0",
+      "required": true,
+      "source": "modrinth",
+      "projectId": "Ha28R6CL",
+      "fileName": "fabric-language-kotlin-1.14.4\u002Bkotlin.2.5.0.jar",
+      "sha256": "d26682a52384a51f63d5e052e62d18629c4465edaa39a6d2d094046a3add277b",
+      "downloadUrl": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "both",
+      "id": "player-animation-library",
+      "version": "1.3.1\u002Bmc.26.x",
+      "required": true,
+      "source": "modrinth",
+      "projectId": "ha1mEyJS",
+      "fileName": "PlayerAnimationLibMerged-1.3.1\u002Bmc.26.x.jar",
+      "sha256": "22cdff52da8655583c4e1b01cc645c7a5945b54c45f2d60c91b490ce509c9c0d",
+      "downloadUrl": "https://cdn.modrinth.com/data/ha1mEyJS/versions/akwsPdPB/PlayerAnimationLibMerged-1.3.1%2Bmc.26.x.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "both",
+      "id": "placeholder-api",
+      "version": "3.2.0\u002B26.3",
+      "required": true,
+      "source": "modrinth",
+      "projectId": "eXts2L7r",
+      "fileName": "placeholder-api-3.2.0\u002B26.3.jar",
+      "sha256": "d9a5351b42a8d79cfc2e7f2a471472f9e4dff3b13874c8d420dbb93600b91a85",
+      "downloadUrl": "https://cdn.modrinth.com/data/eXts2L7r/versions/lXytLqWj/placeholder-api-3.2.0%2B26.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "searchables",
+      "version": "1.0.3",
+      "required": true,
+      "source": "modrinth",
+      "projectId": "fuuu3xnx",
+      "fileName": "Searchables-fabric-26.3-1.0.3.jar",
+      "sha256": "63747116b8903a6ea877c89fc5930c8e366a2abeabc376dc8c00e1b64b05c6b0",
+      "downloadUrl": "https://cdn.modrinth.com/data/fuuu3xnx/versions/wV79bLRS/Searchables-fabric-26.3-1.0.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "both",
+      "id": "simple-voice-chat",
+      "version": "fabric-2.6.28\u002B26.3",
+      "required": true,
+      "source": "modrinth",
+      "projectId": "9eGKb6K1",
+      "fileName": "voicechat-fabric-2.6.28\u002B26.3.jar",
+      "sha256": "845938b6b9d6c73ecd97252fce303e1b30a883cee0fd1634681cff5a21c146f2",
+      "downloadUrl": "https://cdn.modrinth.com/data/9eGKb6K1/versions/6mgv79ZZ/voicechat-fabric-2.6.28%2B26.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "sodium",
+      "version": "mc26.3-0.9.4-fabric",
+      "required": true,
+      "source": "modrinth",
+      "projectId": "AANobbMI",
+      "fileName": "sodium-fabric-0.9.4\u002Bmc26.3.jar",
+      "sha256": "eaabe835d00c45d27fecdaeb41f4a1d8b2152882619f8732b0f4a8c79667462f",
+      "downloadUrl": "https://cdn.modrinth.com/data/AANobbMI/versions/WpLMZKBh/sodium-fabric-0.9.4%2Bmc26.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "sodium-extra",
+      "version": "mc26.3-0.9.7\u002Bfabric",
+      "required": true,
+      "source": "modrinth",
+      "projectId": "PtjYWJkn",
+      "fileName": "sodium-extra-fabric-0.9.7\u002Bmc26.3.jar",
+      "sha256": "c36a08cc9a5b1cab3c0063236e422491c4948ecfd70694eebc504a456dc49488",
+      "downloadUrl": "https://cdn.modrinth.com/data/PtjYWJkn/versions/x7dhlTg5/sodium-extra-fabric-0.9.7%2Bmc26.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "reeses-sodium-options",
+      "version": "mc26.3-2.2.9\u002Bfabric",
+      "required": true,
+      "source": "modrinth",
+      "projectId": "Bh37bMuy",
+      "fileName": "reeses-sodium-options-fabric-2.2.9\u002Bmc26.3.jar",
+      "sha256": "cd4fee8282aedcd0b290913515df91e66abfe44b522719bc04bded1a4e5d7158",
+      "downloadUrl": "https://cdn.modrinth.com/data/Bh37bMuy/versions/4J9doNaF/reeses-sodium-options-fabric-2.2.9%2Bmc26.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "iris",
+      "version": "1.12.3\u002B26.3-fabric",
+      "required": true,
+      "source": "modrinth",
+      "projectId": "YL57xq9U",
+      "fileName": "iris-fabric-1.12.3\u002Bmc26.3.jar",
+      "sha256": "b05f37e8820296bdfcedd79951bc2ed47703289a9c6752d41ec2b533423b15b9",
+      "downloadUrl": "https://cdn.modrinth.com/data/YL57xq9U/versions/fvZhQOqk/iris-fabric-1.12.3%2Bmc26.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "both",
+      "id": "lithium",
+      "version": "mc26.3-0.26.6-fabric",
+      "required": true,
+      "source": "modrinth",
+      "projectId": "gvQqBUqZ",
+      "fileName": "lithium-fabric-0.26.6\u002Bmc26.3.jar",
+      "sha256": "1105ac94bed633f32e5d79de00139dd2425dca322ba6da74550aceaa889695af",
+      "downloadUrl": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/W9og9eYF/lithium-fabric-0.26.6%2Bmc26.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "both",
+      "id": "ferrite-core",
+      "version": "9.0.0-fabric",
+      "required": true,
+      "source": "modrinth",
+      "projectId": "uXXizFIs",
+      "fileName": "ferritecore-9.0.0-fabric.jar",
+      "sha256": "213966c72ed967acc7392beb28a866fba301ff56b9976c2e7801c2db7de6bf22",
+      "downloadUrl": "https://cdn.modrinth.com/data/uXXizFIs/versions/d5ddUdiB/ferritecore-9.0.0-fabric.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "immediatelyfast",
+      "version": "1.17.2\u002B26.3-fabric",
+      "required": true,
+      "source": "modrinth",
+      "projectId": "5ZwdcRci",
+      "fileName": "ImmediatelyFast-Fabric-1.17.2\u002B26.3.jar",
+      "sha256": "8a352b89a4c855203dc6e541242e545519b3963947c78b9dc312bbd2fecc898b",
+      "downloadUrl": "https://cdn.modrinth.com/data/5ZwdcRci/versions/T5V2fmpY/ImmediatelyFast-Fabric-1.17.2%2B26.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "entityculling",
+      "version": "1.12.3",
+      "required": true,
+      "source": "modrinth",
+      "projectId": "NNAgCjsB",
+      "fileName": "entityculling-fabric-1.12.3-mc26.3.jar",
+      "sha256": "dc282418f8204027b2b5e9ff803b392e45e8739c864c2928260708c731c5808f",
+      "downloadUrl": "https://cdn.modrinth.com/data/NNAgCjsB/versions/GhNW7PQ9/entityculling-fabric-1.12.3-mc26.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "dynamic-fps",
+      "version": "3.11.11",
+      "required": true,
+      "source": "modrinth",
+      "projectId": "LQ3K71Q1",
+      "fileName": "dynamic-fps-3.11.11\u002Bminecraft-26.3.0-fabric.jar",
+      "sha256": "fc1926f38bae5ef3342993670bec440344634023273635dd964ab292c1481a2a",
+      "downloadUrl": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/czyFT0J7/dynamic-fps-3.11.11%2Bminecraft-26.3.0-fabric.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "cubes-without-borders",
+      "version": "5.0.1\u002B26.3",
+      "required": true,
+      "source": "modrinth",
+      "projectId": "ETlrkaYF",
+      "fileName": "cwb-5.0.1\u002B26.3.jar",
+      "sha256": "2defbc3280098ace4b5774846c678e8fa84b3cd217073e55af99e99d85a4cd76",
+      "downloadUrl": "https://cdn.modrinth.com/data/ETlrkaYF/versions/CGyl1P7E/cwb-5.0.1%2B26.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "moreculling",
+      "version": "1.9.2",
+      "required": true,
+      "source": "modrinth",
+      "projectId": "51shyZVL",
+      "fileName": "moreculling-fabric-26.3-1.9.2.jar",
+      "sha256": "6e5cd977c5c588e26535bc03d898c5d2ebd3c204c8b45e2677ffd40b98d8eb3b",
+      "downloadUrl": "https://cdn.modrinth.com/data/51shyZVL/versions/loquqFkT/moreculling-fabric-26.3-1.9.2.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "both",
+      "id": "modernfix-mvus",
+      "version": "5.29.1-build.2\u002Bmc26.3",
+      "required": true,
+      "source": "modrinth",
+      "projectId": "TjSm1wrD",
+      "fileName": "modernfix-fabric-5.29.1-build.2\u002Bmc26.3.jar",
+      "sha256": "f2a869e96bf1a84e2ccfc20ddb1f60a37bda569ff17970eafc0a86608b16116b",
+      "downloadUrl": "https://cdn.modrinth.com/data/TjSm1wrD/versions/ePSrE1Ng/modernfix-fabric-5.29.1-build.2%2Bmc26.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "badoptimizations",
+      "version": "3.0.2",
+      "required": true,
+      "source": "modrinth",
+      "projectId": "g96Z4WVZ",
+      "fileName": "BadOptimizations-3.0.2-26.1-4.jar",
+      "sha256": "ffa2f5e68a189edd301a5f924b3f66d683a79bf590af06ba51ffb079f57ddf64",
+      "downloadUrl": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/Yvs8Kmgr/BadOptimizations-3.0.2-26.1-4.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "both",
+      "id": "krypton",
+      "version": "0.3.2",
+      "required": true,
+      "source": "modrinth",
+      "projectId": "fQEb0iXm",
+      "fileName": "krypton-0.3.2.jar",
+      "sha256": "0b4a648b9c2f048247f849712aff58b2bac5b27b60c0072bb6bf493ad8b79fef",
+      "downloadUrl": "https://cdn.modrinth.com/data/fQEb0iXm/versions/UugdIYJw/krypton-0.3.2.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "language-reload",
+      "version": "1.7.8\u002B26.3",
+      "required": true,
+      "source": "modrinth",
+      "projectId": "uLbm7CG6",
+      "fileName": "language-reload-1.7.8\u002B26.3.jar",
+      "sha256": "b40ae2cc0e06f222ef30ef3d3d9fb54d31c6ab137d650c3734609c4317b98986",
+      "downloadUrl": "https://cdn.modrinth.com/data/uLbm7CG6/versions/QVn4cccd/language-reload-1.7.8%2B26.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "both",
+      "id": "xaeros-minimap",
+      "version": "fabric-26.3-26.6.3",
+      "required": true,
+      "source": "modrinth",
+      "projectId": "1bokaNcj",
+      "fileName": "xaerominimap-fabric-26.3-26.6.3.jar",
+      "sha256": "9c64b1a54878c656b487971419b261bd56932abf1265cc2ccd0af9496b9688ef",
+      "downloadUrl": "https://cdn.modrinth.com/data/1bokaNcj/versions/nlWMQvIZ/xaerominimap-fabric-26.3-26.6.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "both",
+      "id": "xaeros-world-map",
+      "version": "fabric-26.3-1.47.3",
+      "required": true,
+      "source": "modrinth",
+      "projectId": "NcUtCpym",
+      "fileName": "xaeroworldmap-fabric-26.3-1.47.3.jar",
+      "sha256": "e38c243c589061288ce5be94b6deb5dc17db1daea8c1a4ff5f1ffbf633841580",
+      "downloadUrl": "https://cdn.modrinth.com/data/NcUtCpym/versions/WcnIWnOg/xaeroworldmap-fabric-26.3-1.47.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "both",
+      "id": "clientsort",
+      "version": "3.104.1\u002B26.3",
+      "required": true,
+      "source": "modrinth",
+      "projectId": "K0AkAin6",
+      "fileName": "clientsort-fabric-3.104.1\u002B26.3.jar",
+      "sha256": "37f812d25307bc011be64a4853e26d848b858599c5068244dd857c521d4078ce",
+      "downloadUrl": "https://cdn.modrinth.com/data/K0AkAin6/versions/UWMryUad/clientsort-fabric-3.104.1%2B26.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "mouse-tweaks",
+      "version": "26.3-2.31-fabric",
+      "required": true,
+      "source": "modrinth",
+      "projectId": "aC3cM3Vq",
+      "fileName": "MouseTweaks-fabric-mc26.3-2.31.jar",
+      "sha256": "7fa35df568c870c45fd144dc9a54139459ded823615dda32bc09d9025831e655",
+      "downloadUrl": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/LeMuMhLv/MouseTweaks-fabric-mc26.3-2.31.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "both",
+      "id": "shulkerboxtooltip",
+      "version": "5.4.3\u002B26.3-fabric",
+      "required": true,
+      "source": "modrinth",
+      "projectId": "2M01OLQq",
+      "fileName": "shulkerboxtooltip-fabric-5.4.3\u002B26.3.jar",
+      "sha256": "2d4a8abd7f7b66daa5073bf5ea2871b3f2d94864d2497d945f71cc961980aaa6",
+      "downloadUrl": "https://cdn.modrinth.com/data/2M01OLQq/versions/60krd8u8/shulkerboxtooltip-fabric-5.4.3%2B26.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "modmenu",
+      "version": "21.0.3",
+      "required": true,
+      "source": "modrinth",
+      "projectId": "mOgUt4GM",
+      "fileName": "modmenu-21.0.3.jar",
+      "sha256": "159ed0af8af08a012d01c2308ce4de4db084afdb19a585c2f0c704d29bce2b60",
+      "downloadUrl": "https://cdn.modrinth.com/data/mOgUt4GM/versions/l3vdx2pJ/modmenu-21.0.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "both",
+      "id": "jade",
+      "version": "26.3.5\u002Bfabric",
+      "required": true,
+      "source": "modrinth",
+      "projectId": "nvQzSEkH",
+      "fileName": "Jade-mc26.3-Fabric-26.3.5.jar",
+      "sha256": "4899d6c60afa2af859b3a7e0824d0ef6b404f26458f831e3d877faa36be9af1c",
+      "downloadUrl": "https://cdn.modrinth.com/data/nvQzSEkH/versions/71CTWqdE/Jade-mc26.3-Fabric-26.3.5.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "both",
+      "id": "appleskin",
+      "version": "3.0.10\u002Bmc26.3",
+      "required": true,
+      "source": "modrinth",
+      "projectId": "EsAfCjCV",
+      "fileName": "appleskin-fabric-mc26.3-3.0.10.jar",
+      "sha256": "cb05087c39f0d860611aa1fae7cf63560214d1b71378a7c903c18dc370b5c3ce",
+      "downloadUrl": "https://cdn.modrinth.com/data/EsAfCjCV/versions/PHjDtQay/appleskin-fabric-mc26.3-3.0.10.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "controlling",
+      "version": "26.3.4",
+      "required": true,
+      "source": "modrinth",
+      "projectId": "xv94TkTM",
+      "fileName": "Controlling-fabric-26.3-26.3.4.jar",
+      "sha256": "5035cb0b29ad3b2e8513b3de061d90c00cd1e5d3a816f9ef22efd6cff74e0611",
+      "downloadUrl": "https://cdn.modrinth.com/data/xv94TkTM/versions/V6AbRm67/Controlling-fabric-26.3-26.3.4.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "betterf3",
+      "version": "20.0.0",
+      "required": true,
+      "source": "modrinth",
+      "projectId": "8shC1gFX",
+      "fileName": "BetterF3-20.0.0-Fabric-26.3.jar",
+      "sha256": "e3ae4820dbbed0cd33e2b89dbb16b8a9f40fa576b39bc83f797658f4468738a5",
+      "downloadUrl": "https://cdn.modrinth.com/data/8shC1gFX/versions/XB7u4eSf/BetterF3-20.0.0-Fabric-26.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "better-advancements",
+      "version": "0.6.0.81",
+      "required": true,
+      "source": "modrinth",
+      "projectId": "Q2OqKxDG",
+      "fileName": "BetterAdvancements-Fabric-26.3-0.6.0.81.jar",
+      "sha256": "b152efb8e99684d520921954c661daa17e50dc6f6450e0e6b2efdd10790f4546",
+      "downloadUrl": "https://cdn.modrinth.com/data/Q2OqKxDG/versions/FQp3HIDr/BetterAdvancements-Fabric-26.3-0.6.0.81.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "status-effect-bars",
+      "version": "1.0.12",
+      "required": true,
+      "source": "modrinth",
+      "projectId": "x02cBj9Y",
+      "fileName": "status-effect-bars-1.0.12.jar",
+      "sha256": "8cb64d13fb73ae1dff415734b980bca0f858311ffa010c8a21522113a9dddee5",
+      "downloadUrl": "https://cdn.modrinth.com/data/x02cBj9Y/versions/aAXJqboy/status-effect-bars-1.0.12.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "chat-heads",
+      "version": "1.3.3",
+      "required": true,
+      "source": "modrinth",
+      "projectId": "Wb5oqrBJ",
+      "fileName": "chat_heads-1.3.3-fabric-26.3.jar",
+      "sha256": "bd19c42f17a263a9cc37c038770ceb9f7dcb31fcb00584672d3d0bd4c6503b6f",
+      "downloadUrl": "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/9O2ZSOkh/chat_heads-1.3.3-fabric-26.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "both",
+      "id": "emotecraft",
+      "version": "3.6.0-b.build.182\u002Bmc26.1-26.4",
+      "required": true,
+      "source": "modrinth",
+      "projectId": "pZ2wrerK",
+      "fileName": "emotecraft-for-MC26.1-26.4-3.6.0-b.build.182.jar",
+      "sha256": "32903265d8f91d5c21cf1b53a2a4c6472fbc869f142f70a579f386019e055773",
+      "downloadUrl": "https://cdn.modrinth.com/data/pZ2wrerK/versions/T9OIqPwN/emotecraft-for-MC26.1-26.4-3.6.0-b.build.182.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "both",
+      "id": "no-chat-reports",
+      "version": "Fabric-MC26.3-v2.21.3",
+      "required": true,
+      "source": "modrinth",
+      "projectId": "qQyHxfxd",
+      "fileName": "NoChatReports-FABRIC-MC26.3-v2.21.3.jar",
+      "sha256": "0f80630feb40d644b8fdef67be2fa56f3cf12ea53c0da356b5d931c8f2fe0355",
+      "downloadUrl": "https://cdn.modrinth.com/data/qQyHxfxd/versions/e3GIS0Ep/NoChatReports-FABRIC-MC26.3-v2.21.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "both",
+      "id": "creativecore",
+      "version": "2.14.25",
+      "required": false,
+      "source": "modrinth",
+      "projectId": "OsZiaDHq",
+      "fileName": "CreativeCore_FABRIC_v2.14.25_mc26.3.jar",
+      "sha256": "65d3dbfd869d884c3952970f9162363afcd81f7d265b1190c4bdf603a4442179",
+      "downloadUrl": "https://cdn.modrinth.com/data/OsZiaDHq/versions/pB8O6fTf/CreativeCore_FABRIC_v2.14.25_mc26.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "both",
+      "id": "mru",
+      "version": "1.0.45\u002B26.3-fabric",
+      "required": false,
+      "source": "modrinth",
+      "projectId": "SNVQ2c0g",
+      "fileName": "mru-1.0.45\u002B26.3-fabric.jar",
+      "sha256": "0e8fac04f58c2ddea51e450208074a350e5f46064324788c24b49cc443d2b5d2",
+      "downloadUrl": "https://cdn.modrinth.com/data/SNVQ2c0g/versions/22Tvjurn/mru-1.0.45%2B26.3-fabric.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "both",
+      "id": "fzzy-config",
+      "version": "0.7.7\u002Bfix3\u002B26.3",
+      "required": false,
+      "source": "modrinth",
+      "projectId": "hYykXjDp",
+      "fileName": "fzzy_config-0.7.7\u002Bfix3\u002B26.3.jar",
+      "sha256": "3d98c61215ae5eb2fe08db5cac6b0da08dc1b6f0a9ac082a3a9ead8eed736b2a",
+      "downloadUrl": "https://cdn.modrinth.com/data/hYykXjDp/versions/YkOumqzV/fzzy_config-0.7.7%2Bfix3%2B26.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "both",
+      "id": "iceberg",
+      "version": "1.4.3.1",
+      "required": false,
+      "source": "modrinth",
+      "projectId": "5faXoLqX",
+      "fileName": "Iceberg-26.3-fabric-1.4.3.1.jar",
+      "sha256": "9d725cc2790c072619bf58846089f33615292af914bcd7b195cda4c5ae07387e",
+      "downloadUrl": "https://cdn.modrinth.com/data/5faXoLqX/versions/zhVGUJyW/Iceberg-26.3-fabric-1.4.3.1.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "prism-lib",
+      "version": "1.1.3",
+      "required": false,
+      "source": "modrinth",
+      "projectId": "1OE8wbN0",
+      "fileName": "Prism-26.3-fabric-1.1.3.jar",
+      "sha256": "2abadba0325de2e50d428f6275d7c21a67c6b4a3fa3020f06c127f0523e0dbb5",
+      "downloadUrl": "https://cdn.modrinth.com/data/1OE8wbN0/versions/ETN2U7Rc/Prism-26.3-fabric-1.1.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "both",
+      "id": "sound-physics-remastered",
+      "version": "fabric-1.5.5\u002B26.3",
+      "required": false,
+      "source": "modrinth",
+      "projectId": "qyVF9oeo",
+      "fileName": "sound-physics-remastered-fabric-1.5.5\u002B26.3.jar",
+      "sha256": "0468675e3cbda308bb273521e1736a0eb175a8d9afe4d3efcac6b9744738642a",
+      "downloadUrl": "https://cdn.modrinth.com/data/qyVF9oeo/versions/JETFdFk8/sound-physics-remastered-fabric-1.5.5%2B26.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "ambientsounds",
+      "version": "6.3.11",
+      "required": false,
+      "source": "modrinth",
+      "projectId": "fM515JnW",
+      "fileName": "AmbientSounds_FABRIC_v6.3.11_mc26.3.jar",
+      "sha256": "5e9677b06ed2ada8108b42e1d78355853b5193565d61af3c9509981344fa1a73",
+      "downloadUrl": "https://cdn.modrinth.com/data/fM515JnW/versions/LFUkYKC1/AmbientSounds_FABRIC_v6.3.11_mc26.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "both",
+      "id": "coolrain",
+      "version": "1.4.0-26.3",
+      "required": false,
+      "source": "modrinth",
+      "projectId": "iDyqnQLT",
+      "fileName": "coolrain-1.4.0-26.3.jar",
+      "sha256": "dc0eedebaf731ce628f2d6b0257b9b86c7f767b7db2da3fdcaece2827eda9f78",
+      "downloadUrl": "https://cdn.modrinth.com/data/iDyqnQLT/versions/K9R06E1l/coolrain-1.4.0-26.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "sound",
+      "version": "2.6.0\u002B26.3-fabric",
+      "required": false,
+      "source": "modrinth",
+      "projectId": "ZouiUX7t",
+      "fileName": "sounds-2.6.0\u002B26.3-fabric.jar",
+      "sha256": "f9ec9c0abfebbbbf255c827e23892fc38d02ed3ff60da2be002f4c87f5ae249e",
+      "downloadUrl": "https://cdn.modrinth.com/data/ZouiUX7t/versions/QCFPBvDa/sounds-2.6.0%2B26.3-fabric.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "presence-footsteps",
+      "version": "1.15.0\u002B26.3",
+      "required": false,
+      "source": "modrinth",
+      "projectId": "rcTfTZr3",
+      "fileName": "PresenceFootsteps-1.15.0\u002B26.3.jar",
+      "sha256": "723f3db9996a258a8cf4c283026eac0f0a78895c2f0b90f2d9e789eb7e4d0be4",
+      "downloadUrl": "https://cdn.modrinth.com/data/rcTfTZr3/versions/dadB31Pe/PresenceFootsteps-1.15.0%2B26.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "immersivemusicmod",
+      "version": "1.1.3-26.3",
+      "required": false,
+      "source": "modrinth",
+      "projectId": "EgBj3Bnf",
+      "fileName": "timm-1.1.3-26.3.jar",
+      "sha256": "a85b3e8dd293c934f714a68d62f9ed0eaec27a3c385662e9f9086d8a46f1d852",
+      "downloadUrl": "https://cdn.modrinth.com/data/EgBj3Bnf/versions/uBBa2bMO/timm-1.1.3-26.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "continuity",
+      "version": "3.0.1\u002B26.3",
+      "required": false,
+      "source": "modrinth",
+      "projectId": "1IjD5062",
+      "fileName": "continuity-3.0.1\u002B26.3.jar",
+      "sha256": "429fb0946118e86cce8ace8b57d07e1971088fb3f8115439bb0f2f12df14f511",
+      "downloadUrl": "https://cdn.modrinth.com/data/1IjD5062/versions/Jt2sCWTQ/continuity-3.0.1%2B26.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "entity-model-features",
+      "version": "3.3.17-fabric-26.3",
+      "required": false,
+      "source": "modrinth",
+      "projectId": "4I1XuqiY",
+      "fileName": "entity_model_features-3.3.17-26.3-fabric.jar",
+      "sha256": "d4e78270aedaf20fe8756f43533f6c768f08de4b41b9be8d5855a75a3c191bbd",
+      "downloadUrl": "https://cdn.modrinth.com/data/4I1XuqiY/versions/UUP6jAsn/entity_model_features-3.3.17-26.3-fabric.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "entitytexturefeatures",
+      "version": "7.2.11-fabric-26.3",
+      "required": false,
+      "source": "modrinth",
+      "projectId": "BVzZfTc1",
+      "fileName": "entity_texture_features-7.2.11-26.3-fabric.jar",
+      "sha256": "ed840e36d6135f2d62dfbe19c3c68bd02287aef6805d19ed370bfd7636e54233",
+      "downloadUrl": "https://cdn.modrinth.com/data/BVzZfTc1/versions/Zr5HBjAL/entity_texture_features-7.2.11-26.3-fabric.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "not-enough-animations",
+      "version": "1.12.8",
+      "required": false,
+      "source": "modrinth",
+      "projectId": "MPCX6s5C",
+      "fileName": "notenoughanimations-fabric-1.12.8-mc26.3.jar",
+      "sha256": "5a7e4683c08f87d5046253e7106097b4830762121483d5f06fd3d2972b97f7e7",
+      "downloadUrl": "https://cdn.modrinth.com/data/MPCX6s5C/versions/U91Zwupb/notenoughanimations-fabric-1.12.8-mc26.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "3dskinlayers",
+      "version": "1.12.0",
+      "required": false,
+      "source": "modrinth",
+      "projectId": "zV5r3pPn",
+      "fileName": "skinlayers3d-fabric-1.12.0-mc26.3.jar",
+      "sha256": "7084beb1ee200ff3d1f276a92889983e94c05abda7ce58a44d19644d0c7ace8f",
+      "downloadUrl": "https://cdn.modrinth.com/data/zV5r3pPn/versions/Dt9uLOmM/skinlayers3d-fabric-1.12.0-mc26.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "wavey-capes",
+      "version": "1.11.4",
+      "required": false,
+      "source": "modrinth",
+      "projectId": "kYuIpRLv",
+      "fileName": "waveycapes-fabric-1.11.4-mc26.3.jar",
+      "sha256": "35957020f28b0d51f66b6873cadb6147ad42592fea4121def9c07c2abdb3cbbb",
+      "downloadUrl": "https://cdn.modrinth.com/data/kYuIpRLv/versions/9F33i6ru/waveycapes-fabric-1.11.4-mc26.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "fwa",
+      "version": "1.3.15",
+      "required": false,
+      "source": "modrinth",
+      "projectId": "IAzUFvS6",
+      "fileName": "fwa\u002B26.3-1.3.15.jar",
+      "sha256": "f615ddceda1ebf63d6ddf7caedead8190a4b3bed3beadea184f47df1f4227a8c",
+      "downloadUrl": "https://cdn.modrinth.com/data/IAzUFvS6/versions/LkxiwjWg/fwa%2B26.3-1.3.15.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "itemphysic-lite",
+      "version": "1.6.13",
+      "required": false,
+      "source": "modrinth",
+      "projectId": "OuyCgP8t",
+      "fileName": "ItemPhysicLite_FABRIC_v1.6.13_mc26.3.jar",
+      "sha256": "7efaf610700cbc79812f771a5c7f3d7109b582e1e7e24e856f1ad19a23d9bd6c",
+      "downloadUrl": "https://cdn.modrinth.com/data/OuyCgP8t/versions/1olTsx7b/ItemPhysicLite_FABRIC_v1.6.13_mc26.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "wakes",
+      "version": "0.7.3\u002B26.3",
+      "required": false,
+      "source": "modrinth",
+      "projectId": "dlNu0RQY",
+      "fileName": "wakes-0.7.3\u002B26.3.jar",
+      "sha256": "66b10a00ec6188fb52ec40ad7cf03e784df7f28f8db10e5952d1c52d2d6a6a26",
+      "downloadUrl": "https://cdn.modrinth.com/data/dlNu0RQY/versions/8kcYA6A0/wakes-0.7.3%2B26.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "explosive-enhancement",
+      "version": "1.4.2-26.2",
+      "required": false,
+      "source": "modrinth",
+      "projectId": "OSQ8mw2r",
+      "fileName": "explosive-enhancement-1.4.2-26.2.jar",
+      "sha256": "8d1031d1599384f114a2ed0e40a7d64ee1913df2933a00f4cc1c18a6ce7cdd1f",
+      "downloadUrl": "https://cdn.modrinth.com/data/OSQ8mw2r/versions/q9vZmPqg/explosive-enhancement-1.4.2-26.2.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "both",
+      "id": "subtle-effects",
+      "version": "1.15.3",
+      "required": false,
+      "source": "modrinth",
+      "projectId": "4q8UOK1d",
+      "fileName": "SubtleEffects-fabric-26.3-1.15.3.jar",
+      "sha256": "d19241f96b5cb3a6148c64f661416843aa37edd58c90345f9314faabb6b5a5d7",
+      "downloadUrl": "https://cdn.modrinth.com/data/4q8UOK1d/versions/igsrd43g/SubtleEffects-fabric-26.3-1.15.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "visuality",
+      "version": "0.7.15\u002B26.3",
+      "required": false,
+      "source": "modrinth",
+      "projectId": "rI0hvYcd",
+      "fileName": "visuality-0.7.15\u002B26.3.jar",
+      "sha256": "9810f96dc433719eb0c6e02229930308e708b5698c12c596e44c7d563b789f63",
+      "downloadUrl": "https://cdn.modrinth.com/data/rI0hvYcd/versions/BNe9kpJ7/visuality-0.7.15%2B26.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "fallingleaves",
+      "version": "2.0.9\u002B26.3",
+      "required": false,
+      "source": "modrinth",
+      "projectId": "WhbRG4iK",
+      "fileName": "fallingleaves-2.0.9\u002B26.3.jar",
+      "sha256": "eb90d4c2626c755dae35807f2cf84e60c4f63ce5cfda2165d5754bd0ff11f943",
+      "downloadUrl": "https://cdn.modrinth.com/data/WhbRG4iK/versions/2mGKMscV/fallingleaves-2.0.9%2B26.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "smooth-swapping",
+      "version": "0.9.11-26.3",
+      "required": false,
+      "source": "modrinth",
+      "projectId": "ydZic5r4",
+      "fileName": "smoothswapping-0.9.11-26.3-fabric.jar",
+      "sha256": "050ad2b0bc97e36599944666b065beb91d4b15c85a3db34c796b747468dc26b5",
+      "downloadUrl": "https://cdn.modrinth.com/data/ydZic5r4/versions/TYYQn5Mn/smoothswapping-0.9.11-26.3-fabric.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "blur-plus",
+      "version": "6.3.1\u002B26.3-fabric",
+      "required": false,
+      "source": "modrinth",
+      "projectId": "NK39zBp2",
+      "fileName": "blur-fabric-6.3.1\u002B26.3.jar",
+      "sha256": "90c1ad07e6a10b368d6847087b98a29803feea642795a1d9783b740c8b6455a8",
+      "downloadUrl": "https://cdn.modrinth.com/data/NK39zBp2/versions/5tm9vpXT/blur-fabric-6.3.1%2B26.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "dynamiccrosshair",
+      "version": "9.16\u002B26.3-fabric",
+      "required": false,
+      "source": "modrinth",
+      "projectId": "ZcR9weSm",
+      "fileName": "dynamiccrosshair-9.16\u002B26.3-fabric.jar",
+      "sha256": "e673b4972c99455ab278b19a976a8dcb89905a47f43ddda9c3f34ac0a2591a1e",
+      "downloadUrl": "https://cdn.modrinth.com/data/ZcR9weSm/versions/oy5hKW7R/dynamiccrosshair-9.16%2B26.3-fabric.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "make_bubbles_pop",
+      "version": "0.3.4-fabric",
+      "required": false,
+      "source": "modrinth",
+      "projectId": "gPCdW0Wr",
+      "fileName": "make_bubbles_pop-0.3.4-fabric-mc26.2.x.jar",
+      "sha256": "00beaad4e7e0b8265f8177dc8e581906cd2fd65beab65d991bd1707f6d84235a",
+      "downloadUrl": "https://cdn.modrinth.com/data/gPCdW0Wr/versions/CAFPNCYd/make_bubbles_pop-0.3.4-fabric-mc26.2.x.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "advancement-plaques",
+      "version": "1.7.3",
+      "required": false,
+      "source": "modrinth",
+      "projectId": "9NM0dXub",
+      "fileName": "AdvancementPlaques-26.3-fabric-1.7.3.jar",
+      "sha256": "fe1b6bc1de2ef3c94f3155a47443a74bbe41f562a155c056fd6171850f815382",
+      "downloadUrl": "https://cdn.modrinth.com/data/9NM0dXub/versions/CWKBEIsY/AdvancementPlaques-26.3-fabric-1.7.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "legendary-tooltips",
+      "version": "1.6.3",
+      "required": false,
+      "source": "modrinth",
+      "projectId": "atHH8NyV",
+      "fileName": "LegendaryTooltips-26.3-fabric-1.6.3.jar",
+      "sha256": "cf27a8a04fe7ae120f4fde750c563c399ae55131b4d86090e98b19f5ed9ad04f",
+      "downloadUrl": "https://cdn.modrinth.com/data/atHH8NyV/versions/Yqi0k5XH/LegendaryTooltips-26.3-fabric-1.6.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "lambdynamiclights",
+      "version": "4.13.1\u002B26.3",
+      "required": false,
+      "source": "modrinth",
+      "projectId": "yBW8D80W",
+      "fileName": "lambdynamiclights-4.13.1\u002B26.3.jar",
+      "sha256": "ef79ac9783939cb65c369fd8c92e4c7ef02bf6b955e433dbf95bd9c92a0532a0",
+      "downloadUrl": "https://cdn.modrinth.com/data/yBW8D80W/versions/psn1Sf1S/lambdynamiclights-4.13.1%2B26.3.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "both",
+      "id": "distanthorizons",
+      "version": "3.5.0-26.3",
+      "required": false,
+      "source": "modrinth",
+      "projectId": "uCdwusMi",
+      "fileName": "DistantHorizons-3.5.0-26.3-fabric-neoforge.jar",
+      "sha256": "b5e33e1e1a833ecf9478c3f3644a06d4f797fe690f5fb2fa2b0bc952b6c01236",
+      "downloadUrl": "https://cdn.modrinth.com/data/uCdwusMi/versions/XaC1n3Jz/DistantHorizons-3.5.0-26.3-fabric-neoforge.jar",
+      "destinationPath": null
+    },
+    {
+      "side": "client",
+      "id": "grassrise-mod",
+      "version": "2.0.0",
+      "required": false,
+      "source": "modrinth",
+      "projectId": "XEbPlg55",
+      "fileName": "grassrise-2.0.0\u002Bmc26.3-fabric.jar",
+      "sha256": "1ea0a67215ccfc1ccfc2d2f6c0db9951e4d7d90d775fb0a611a7372b1829ae9b",
+      "downloadUrl": "https://cdn.modrinth.com/data/XEbPlg55/versions/GioA1CUH/grassrise-2.0.0%2Bmc26.3-fabric.jar",
+      "destinationPath": null
+    }
+  ],
+  "configs": [],
+  "resourcePacks": [],
+  "shaderPacks": [],
+  "server": {
+    "name": "O BUEIRO",
+    "host": "mine.obueiro.com.br",
+    "port": 25565
+  },
+  "releaseNotes": [
+    "Hold my itens removido"
+  ],
+  "featuredVisuals": null,
+  "visualPresets": [
+    {
+      "id": "leve",
+      "name": "Leve",
+      "description": "Para notebooks, v\u00EDdeo integrado e PCs com 8 GB de RAM. Os shaders ficam instalados, mas desligados.",
+      "shaders": [
+        {
+          "projectId": "izsIPI7a",
+          "profile": null,
+          "active": false
+        },
+        {
+          "projectId": "HVnmMxH1",
+          "profile": null,
+          "active": false
+        },
+        {
+          "projectId": "R6NEzAwj",
+          "profile": null,
+          "active": false
+        },
+        {
+          "projectId": "Q1vvjJYV",
+          "profile": null,
+          "active": false
+        },
+        {
+          "projectId": "lLqFfGNs",
+          "profile": null,
+          "active": false
+        }
+      ],
+      "resourcePacks": [],
+      "optionalMods": [],
+      "performance": {
+        "memoryMb": 4096,
+        "renderDistance": 8,
+        "simulationDistance": 6,
+        "clouds": "off"
+      }
+    },
+    {
+      "id": "medio",
+      "name": "M\u00E9dio",
+      "description": "Experi\u00EAncia completa: sons, anima\u00E7\u00F5es, Distant Horizons leve e Complementary Reimagined no perfil Potato.",
+      "shaders": [
+        {
+          "projectId": "HVnmMxH1",
+          "profile": "POTATO",
+          "active": true,
+          "options": {
+            "SHADOW_QUALITY": "-1",
+            "shadowDistance": "64.0",
+            "WATER_REFLECT_QUALITY": "1",
+            "BLOCK_REFLECT_QUALITY": "0",
+            "LIGHTSHAFT_QUALI_DEFINE": "0",
+            "SSAO_QUALI_DEFINE": "2",
+            "FXAA_DEFINE": "-1",
+            "DETAIL_QUALITY": "0",
+            "CLOUD_QUALITY": "1",
+            "ANISOTROPIC_FILTER": "0",
+            "COLORED_LIGHTING": "0",
+            "WORLD_SPACE_REFLECTIONS": "-1",
+            "ENTITY_SHADOW": "-1",
+            "RAIN_PUDDLES": "0"
+          }
+        },
+        {
+          "projectId": "izsIPI7a",
+          "profile": null,
+          "active": false
+        },
+        {
+          "projectId": "R6NEzAwj",
+          "profile": null,
+          "active": false
+        },
+        {
+          "projectId": "Q1vvjJYV",
+          "profile": null,
+          "active": false
+        },
+        {
+          "projectId": "lLqFfGNs",
+          "profile": null,
+          "active": false
+        }
+      ],
+      "resourcePacks": [
+        "DDTvDpUm",
+        "OOBh7JD5",
+        "e9hOo6qt",
+        "uvpymuxq",
+        "TAIMVZCL",
+        "YAVTU8mK",
+        "50dA9Sha"
+      ],
+      "optionalMods": [
+        "creativecore",
+        "mru",
+        "fzzy-config",
+        "iceberg",
+        "prism-lib",
+        "sound-physics-remastered",
+        "ambientsounds",
+        "coolrain",
+        "sound",
+        "presence-footsteps",
+        "immersivemusicmod",
+        "continuity",
+        "entity-model-features",
+        "entitytexturefeatures",
+        "not-enough-animations",
+        "3dskinlayers",
+        "wavey-capes",
+        "fwa",
+        "itemphysic-lite",
+        "wakes",
+        "explosive-enhancement",
+        "subtle-effects",
+        "visuality",
+        "fallingleaves",
+        "smooth-swapping",
+        "blur-plus",
+        "dynamiccrosshair",
+        "make_bubbles_pop",
+        "advancement-plaques",
+        "legendary-tooltips",
+        "lambdynamiclights",
+        "distanthorizons",
+        "grassrise-mod"
+      ],
+      "builtInPacks": [
+        {
+          "id": "continuity:glass_pane_culling_fix",
+          "modId": "continuity"
+        },
+        {
+          "id": "continuity:default",
+          "modId": "continuity"
+        }
+      ],
+      "performance": {
+        "memoryMb": 6144,
+        "renderDistance": 10,
+        "simulationDistance": 8,
+        "clouds": "fancy"
+      },
+      "distantHorizons": {
+        "renderDistance": 96,
+        "horizontalQuality": "LOW",
+        "maxHorizontalResolution": "TWO_BLOCKS",
+        "transparency": "DISABLED",
+        "ssao": false,
+        "threads": 2,
+        "threadRunTimeRatio": 0.5
+      }
+    },
+    {
+      "id": "alto",
+      "name": "Alto",
+      "description": "Para PC forte: tudo do M\u00E9dio, com Complementary Unbound no perfil High e Distant Horizons mais n\u00EDtido.",
+      "shaders": [
+        {
+          "projectId": "R6NEzAwj",
+          "profile": "HIGH",
+          "active": true
+        },
+        {
+          "projectId": "izsIPI7a",
+          "profile": null,
+          "active": false
+        },
+        {
+          "projectId": "HVnmMxH1",
+          "profile": null,
+          "active": false
+        },
+        {
+          "projectId": "Q1vvjJYV",
+          "profile": null,
+          "active": false
+        },
+        {
+          "projectId": "lLqFfGNs",
+          "profile": null,
+          "active": false
+        }
+      ],
+      "resourcePacks": [
+        "DDTvDpUm",
+        "OOBh7JD5",
+        "e9hOo6qt",
+        "uvpymuxq",
+        "TAIMVZCL",
+        "YAVTU8mK",
+        "50dA9Sha"
+      ],
+      "optionalMods": [
+        "creativecore",
+        "mru",
+        "fzzy-config",
+        "iceberg",
+        "prism-lib",
+        "sound-physics-remastered",
+        "ambientsounds",
+        "coolrain",
+        "sound",
+        "presence-footsteps",
+        "immersivemusicmod",
+        "continuity",
+        "entity-model-features",
+        "entitytexturefeatures",
+        "not-enough-animations",
+        "3dskinlayers",
+        "wavey-capes",
+        "fwa",
+        "itemphysic-lite",
+        "wakes",
+        "explosive-enhancement",
+        "subtle-effects",
+        "visuality",
+        "fallingleaves",
+        "smooth-swapping",
+        "blur-plus",
+        "dynamiccrosshair",
+        "make_bubbles_pop",
+        "advancement-plaques",
+        "legendary-tooltips",
+        "lambdynamiclights",
+        "distanthorizons",
+        "grassrise-mod"
+      ],
+      "builtInPacks": [
+        {
+          "id": "continuity:glass_pane_culling_fix",
+          "modId": "continuity"
+        },
+        {
+          "id": "continuity:default",
+          "modId": "continuity"
+        }
+      ],
+      "performance": {
+        "memoryMb": 8192,
+        "renderDistance": 12,
+        "simulationDistance": 8,
+        "clouds": "fancy"
+      },
+      "distantHorizons": {
+        "renderDistance": 96,
+        "horizontalQuality": "MEDIUM",
+        "maxHorizontalResolution": "BLOCK",
+        "transparency": "COMPLETE",
+        "ssao": true,
+        "threads": 4,
+        "threadRunTimeRatio": 0.7
+      }
+    }
+  ]
+}
